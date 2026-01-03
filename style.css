@@ -1,0 +1,50 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+}  
+.all{
+	height: 90%;
+	width: 41%;
+	background-color: rgb(123, 144, 163);
+	border-radius: 15px;
+	overflow: hidden;
+}
+.result{
+	height: 100px;
+	width: 100%;
+	background-color: rgb(73, 110, 155);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 3rem;
+}
+.main{
+	height: 84%;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 7%;
+	
+}
+.card{
+	height: 130px;
+	width: 130px;
+	background-color: rgb(62, 28, 218);
+	margin: 3px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 3rem;
+	cursor: pointer;
+}
